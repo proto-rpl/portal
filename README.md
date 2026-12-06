@@ -17,4 +17,4 @@ Exploring and recreating "protoduplicating" classic TUI-based applications that 
 ### 📫 Links
 
 * **Website:** [https://github.com/proto-rpl](https://github.com/proto-rpl)
-* **GitHub:** [github.com/ProtoDup](https://github.com/proto-rpl)
+* **GitHub:** [github.com/proto-rpl](https://github.com/proto-rpl)
